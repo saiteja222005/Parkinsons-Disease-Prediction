@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Professional Resources</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        /* ===== PAGE HEADER ===== */
+        .header {
+            max-width: 1300px;
+            margin: 40px auto 30px;
+            padding: 0 24px;
+        }
+
+        .header h1 {
+            font-size: 30px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        /* ===== GRID ===== */
+        .grid {
+            max-width: 1300px;
+            margin: 0 auto 60px;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 26px 26px 28px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #475569;
+            line-height: 1.6;
+            margin-bottom: 14px;
+        }
+
+        .meta {
+            font-size: 14px;
+            color: #475569;
+            margin-bottom: 16px;
+        }
+
+        .meta strong {
+            color: #0f172a;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn {
+            margin-top: auto;
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #2563eb;
+            border: 1px solid #c7d2fe;
+        }
+
+        /* ===== SECURITY ===== */
+        .security {
+            max-width: 1300px;
+            margin: 0 auto 80px;
+            padding: 24px;
+        }
+
+        .security-box {
+            background: white;
+            border-radius: 16px;
+            padding: 26px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .security h4 {
+            margin-bottom: 8px;
+        }
+
+        .security p {
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .blue {
+            color: #2563eb;
+        }
+
+        .purple {
+            color: #7c3aed;
+        }
+
+        .teal {
+            color: #0ea5e9;
+        }
+
+        @media (max-width: 1100px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .security-box {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Professional Resources</h1>
+    </div>
+
+    <!-- RESOURCE GRID -->
+    <div class="grid">
+
+        <div class="card">
+            <h3>Professional Research Datasets</h3>
+            <p>
+                Access comprehensive research datasets for Parkinson’s studies including
+                longitudinal patient data and biomarker correlations.
+            </p>
+            <div class="meta">
+                <strong>Access:</strong> Healthcare professionals only<br>
+                <strong>Formats:</strong> CSV, JSON<br>
+                <strong>Size:</strong> 50,000+ patient records
+            </div>
+            <button class="btn">Request Access</button>
+        </div>
+
+        <div class="card">
+            <h3>Continuing Education</h3>
+            <p>
+                CME-accredited courses on Parkinson’s disease management, latest research,
+                and advanced treatment protocols.
+            </p>
+            <div class="meta">
+                <strong>Credits:</strong> AMA PRA Category 1<br>
+                <strong>Format:</strong> Online modules, webinars
+            </div>
+            <button class="btn">Browse Courses</button>
+        </div>
+
+        <div class="card">
+            <h3>Clinical Guidelines</h3>
+            <p>
+                Evidence-based clinical guidelines for Parkinson’s diagnosis and treatment,
+                updated regularly.
+            </p>
+            <div class="meta">
+                <strong>Sources:</strong> AAN, MDS, NICE<br>
+                <strong>Access:</strong> PDFs, interactive tools
+            </div>
+            <button class="btn btn-outline">Download Guidelines</button>
+        </div>
+
+        <div class="card">
+            <h3>Peer Consultation Network</h3>
+            <p>
+                Connect with movement disorder specialists worldwide for case consultations
+                and collaborative care.
+            </p>
+            <div class="meta">
+                <strong>Network:</strong> 500+ specialists<br>
+                <strong>Privacy:</strong> HIPAA-compliant
+            </div>
+            <button class="btn">Join Network</button>
+        </div>
+
+        <div class="card">
+            <h3>Patient Management Suite</h3>
+            <p>
+                Comprehensive patient management tools including treatment tracking,
+                outcome monitoring, and care coordination.
+            </p>
+            <div class="meta">
+                <strong>Integration:</strong> EMR compatible<br>
+                <strong>Reports:</strong> Automated summaries
+            </div>
+            <button class="btn">Access Suite</button>
+        </div>
+
+        <div class="card">
+            <h3>Research Collaboration Hub</h3>
+            <p>
+                Collaborate on Parkinson’s research projects with shared datasets,
+                funding opportunities, and publication support.
+            </p>
+            <div class="meta">
+                <strong>Projects:</strong> Multi-center trials<br>
+                <strong>Funding:</strong> Grant assistance
+            </div>
+            <button class="btn">Join Hub</button>
+        </div>
+
+        <div class="card">
+            <h3>Professional Clinical Dataset</h3>
+            <p>
+                Comprehensive clinical dataset including patient outcomes, treatment efficacy,
+                and biomarker correlations.
+            </p>
+            <div class="meta">
+                <strong>Records:</strong> 75,000+ cases<br>
+                <strong>Duration:</strong> 15-year study
+            </div>
+            <button class="btn">Request Dataset</button>
+        </div>
+
+    </div>
+
+    <!-- SECURITY SECTION -->
+    <div class="security">
+        <div class="security-box">
+            <div>
+                <h4 class="blue">Verified Credentials</h4>
+                <p>
+                    All professional access requires verified medical credentials and
+                    institutional affiliation.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="purple">HIPAA Compliance</h4>
+                <p>
+                    Full HIPAA compliance with encrypted data transmission and secure access
+                    controls.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="teal">Audit Trail</h4>
+                <p>
+                    Complete audit trails for all professional activities and data access
+                    for compliance.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

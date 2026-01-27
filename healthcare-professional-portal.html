@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Healthcare Professional Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            max-width: 1200px;
+            margin: 40px auto 30px;
+            padding: 0 20px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #475569;
+            max-width: 900px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* ===== GRID ===== */
+        .grid {
+            max-width: 1200px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 34px 28px;
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.06);
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+        }
+
+        /* ===== ICONS ===== */
+        .icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .blue {
+            background: #eef2ff;
+            color: #2563eb;
+        }
+
+        .purple {
+            background: #f3e8ff;
+            color: #7c3aed;
+        }
+
+        .cyan {
+            background: #ecfeff;
+            color: #06b6d4;
+        }
+
+        .orange {
+            background: #fff7ed;
+            color: #f59e0b;
+        }
+
+        /* ===== TEXT ===== */
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #475569;
+            line-height: 1.6;
+            margin-bottom: 22px;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #2563eb;
+            border: 1px solid #c7d2fe;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Healthcare Professional Portal</h1>
+        <p>
+            Advanced clinical tools, research datasets, batch processing capabilities,
+            EMR integrations, and AI-powered decision support for Parkinson's specialists.
+        </p>
+    </div>
+
+    <!-- 2x2 GRID -->
+    <div class="grid">
+
+        <!-- Clinical Assessment Tools -->
+        <div class="card">
+            <div class="icon blue">🩺</div>
+            <h3>Clinical Assessment Tools</h3>
+            <p>
+                Advanced diagnostic tools and assessment protocols for Parkinson’s evaluation.
+            </p>
+            <button class="btn">Access Tools</button>
+        </div>
+
+        <!-- Batch Processing -->
+        <div class="card">
+            <div class="icon purple">📑</div>
+            <h3>Batch Processing</h3>
+            <p>
+                Process multiple patient assessments and generate comprehensive reports.
+            </p>
+            <button class="btn">Batch Process</button>
+        </div>
+
+        <!-- EMR Integration -->
+        <div class="card">
+            <div class="icon cyan">🔗</div>
+            <h3>EMR Integration</h3>
+            <p>
+                Seamless integration with major EMR systems for automated data synchronization.
+            </p>
+            <button class="btn">Configure Integration</button>
+        </div>
+
+        <!-- AI Decision Support -->
+        <div class="card">
+            <div class="icon orange">🧠</div>
+            <h3>AI Decision Support</h3>
+            <p>
+                Machine learning–powered clinical decision support and treatment recommendations.
+            </p>
+            <button class="btn">Access AI Support</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

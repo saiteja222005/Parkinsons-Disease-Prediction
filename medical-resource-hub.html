@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Medical Resource Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        /* ===== PAGE HEADER ===== */
+        .header {
+            max-width: 1200px;
+            margin: 40px auto 30px;
+            padding: 0 20px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #475569;
+            max-width: 800px;
+            font-size: 16px;
+        }
+
+        /* ===== GRID ===== */
+        .grid {
+            max-width: 1200px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 32px 26px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            margin: 0 auto 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+        .blue {
+            background: #eef2ff;
+            color: #2563eb;
+        }
+
+        .purple {
+            background: #f3e8ff;
+            color: #7c3aed;
+        }
+
+        .teal {
+            background: #ecfeff;
+            color: #0ea5e9;
+        }
+
+        .orange {
+            background: #fff7ed;
+            color: #f97316;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #475569;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 22px;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #2563eb;
+            border: 1px solid #c7d2fe;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        /* ===== MODAL ===== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 18px;
+            max-width: 800px;
+            margin: 0 auto;
+            max-height: 80vh;
+            overflow-y: auto;
+            padding: 30px;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            color: #0f172a;
+        }
+
+        .close {
+            font-size: 28px;
+            cursor: pointer;
+            color: #64748b;
+        }
+
+        .resource-list {
+            display: grid;
+            gap: 16px;
+        }
+
+        .resource-item {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 16px;
+            background: #f8fafc;
+        }
+
+        .resource-item h4 {
+            margin: 0 0 8px 0;
+            color: #1e293b;
+        }
+
+        .resource-item p {
+            margin: 0 0 8px 0;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .resource-meta {
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Medical Resource Hub</h1>
+        <p>
+            Evidence-based educational materials, clinical datasets, and research resources
+            for patients, families, and clinicians.
+        </p>
+    </div>
+
+    <!-- 2x2 GRID -->
+    <div class="grid">
+
+        <!-- Clinical Datasets -->
+        <div class="card">
+            <div class="icon blue">🗄</div>
+            <h3>Clinical Datasets</h3>
+            <p>Access anonymized clinical data for Parkinson’s research and analysis.</p>
+            <button class="btn-primary">Browse Datasets</button>
+        </div>
+
+        <!-- Medical Guides -->
+        <div class="card">
+            <div class="icon purple">📘</div>
+            <h3>Medical Guides</h3>
+            <p>Comprehensive treatment protocols and patient care guidelines.</p>
+            <button class="btn-outline">View Guides</button>
+        </div>
+
+        <!-- Research Tools -->
+        <div class="card">
+            <div class="icon teal">🔬</div>
+            <h3>Research Tools</h3>
+            <p>Advanced analysis tools and methodologies for medical research.</p>
+            <button class="btn-outline">Research Tools</button>
+        </div>
+
+        <!-- Community Resources -->
+        <div class="card">
+            <div class="icon orange">👥</div>
+            <h3>Community Resources</h3>
+            <p>Support networks, advocacy groups, and patient communities.</p>
+            <button class="btn-outline">Find Support</button>
+        </div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div id="resourceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Resources</h2>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div id="modalContent" class="loading">Loading resources...</div>
+        </div>
+    </div>
+
+</body>
+
+<script>
+    // Resource data endpoints
+    const endpoints = {
+        'datasets': '/api/datasets',
+        'guides': '/api/guides',
+        'tools': '/api/tools',
+        'community': '/api/community'
+    };
+
+    // Add click handlers to buttons
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.btn-primary, .btn-outline').forEach(button => {
+            button.addEventListener('click', function () {
+                const card = this.closest('.card');
+                const resourceType = getResourceType(card);
+                loadResources(resourceType);
+            });
+        });
+    });
+
+    function getResourceType(card) {
+        const title = card.querySelector('h3').textContent.toLowerCase();
+        if (title.includes('datasets')) return 'datasets';
+        if (title.includes('guides')) return 'guides';
+        if (title.includes('tools')) return 'tools';
+        if (title.includes('community')) return 'community';
+        return 'datasets'; // fallback
+    }
+
+    function loadResources(type) {
+        const modal = document.getElementById('resourceModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalContent = document.getElementById('modalContent');
+
+        modalTitle.textContent = getTitle(type);
+        modal.style.display = 'block';
+        modalContent.innerHTML = '<div class="loading">Loading resources...</div>';
+
+        fetch('http://localhost:8080' + endpoints[type])
+            .then(response => response.json())
+            .then(data => {
+                displayResources(data, type);
+            })
+            .catch(error => {
+                modalContent.innerHTML = '<div class="loading">Error loading resources. Please try again.</div>';
+                console.error('Error:', error);
+            });
+    }
+
+    function getTitle(type) {
+        const titles = {
+            'datasets': 'Clinical Datasets',
+            'guides': 'Medical Guides',
+            'tools': 'Research Tools',
+            'community': 'Community Resources'
+        };
+        return titles[type] || 'Resources';
+    }
+
+    function displayResources(resources, type) {
+        const modalContent = document.getElementById('modalContent');
+        let html = '<div class="resource-list">';
+
+        resources.forEach(resource => {
+            html += '<div class="resource-item">';
+            html += '<h4>' + (resource.title || resource.name) + '</h4>';
+            html += '<p>' + resource.description + '</p>';
+
+            if (type === 'datasets') {
+                html += '<div class="resource-meta">Size: ' + resource.size + ' | Format: ' + resource.format + ' | Access: ' + resource.access + '</div>';
+            } else if (type === 'guides') {
+                html += '<div class="resource-meta">Category: ' + resource.category + ' | Pages: ' + resource.pages + '</div>';
+            } else if (type === 'tools') {
+                html += '<div class="resource-meta">Platform: ' + resource.platform + ' | License: ' + resource.license + '</div>';
+            } else if (type === 'community') {
+                html += '<div class="resource-meta">Type: ' + resource.type + ' | Website: ' + resource.website + '</div>';
+            }
+
+            html += '</div>';
+        });
+
+        html += '</div>';
+        modalContent.innerHTML = html;
+    }
+
+    function closeModal() {
+        document.getElementById('resourceModal').style.display = 'none';
+    }
+
+    // Close modal when clicking outside
+    window.onclick = function (event) {
+        const modal = document.getElementById('resourceModal');
+        if (event.target === modal) {
+            modal.style.display = 'none';
+        }
+    }
+</script>
+
+</html>
